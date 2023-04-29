@@ -22,3 +22,4 @@ Consumer is a module which takes responsible for converting CD Scene objects to 
 
 And every Producer/Consumer is a dll or just a class if you don't want to expose.
 
+Processor is a framework module to connect one Producer to one Consumer. So it can do some common optimization jobs for different Producers and Consumers. For example, you want to operate every produced mesh. You don't need to write your algorithm inside every Producer. You just need to write it in the Processor.
