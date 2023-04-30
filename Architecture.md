@@ -8,9 +8,9 @@ For example, Maya is professional at Modeling and Animation, Unreal is professio
 
 ![image](https://user-images.githubusercontent.com/75730859/235345456-9ca9bd4b-622f-4791-a791-f989863d5f89.png)
 
-To solve this issue, there is also an open source project assimp in the github. It is very convenient to us in the early development of CatDogEngine. But when it comes to develop advanced features such as punctual lights, skeleton animations, blendshape animations. It has many bugs in the process of translation.
+In open source community, there is a project named assimp which is convenient for developers to convert different 3D file formats. But when it comes to develop advanced features such as punctual lights, skeleton animations, blendshape animations. It occurs many bugs in the data translation.
 
-We known the best way to solve it is to contribute to assimp and help it grow better. Actually, I am active to report issues to assimp and see if I can help to fix. After some investigations, I think my design is different with assimp. For example, I will use fbx sdk to parse .fbx file as it is well maintained by Autodesk. Every user can download fbx sdk by themselves to avoid license issue. Instead, assimp and OpenFBX need to avoid license issue to include them directly in build so they would like to parse in ASCII text file format. And I would like to store scene data in different flatten arrays and use ID to associate them.
+The best way to solve it is to contribute to assimp and I am active to report issues to assimp and see if I can help to fix. But some designs of basic data struct is different with what we want. For example, assimp bone node reused node to present so it requires to append a special string such as "Assimp_Fbx" to bone node' name. Assimp light data pre-calculates light intensity to light color so that we can't get intensity property after translation. There are serveral cases which will take me many time to modify or impossible to modify. So I decided to write a new translation tool and it also will have more abilities such as integrate different PCG(Procedural Content Generation), AIGC(AI Content Generation) tools in the 3D graphics area.
 
 # Design pattern
 
