@@ -13,4 +13,5 @@ Also, you can see node hierarchy and mesh, material, texture info.
 ![image](https://user-images.githubusercontent.com/75730859/235350184-4b40a9d1-5136-4889-9b16-d1ed51d296fb.png)
 
 We also care about performance issue so that we store all scene objects in plain array. We don't want to write a big class to storage every related data inside it to make a big object. That is not CPU cache friendly if you just want to loop all transform nodes or all mesh nodes. In our way, the memory address is consistent when you loop every kind of scene objects. And different scene objects are associated with object ID which is same to plain array index which can be O(1) to get the object you want.
+
 ![image](https://user-images.githubusercontent.com/75730859/235350468-c298a2bc-cf50-4c36-8046-231575ae7725.png)
