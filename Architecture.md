@@ -16,7 +16,7 @@ The best way to solve it is to contribute to assimp and I am active to report is
 
 At first, we designed a series of APIs to describe objects in the SceneGraph. The design references assimp, OpenGEX and some other related products. Then we designed a pipeline framework to include different modules to generate/import/export data.
 
-![SceneGraph](https://opengex.org/diagram.svg)
+![image](https://user-images.githubusercontent.com/75730859/235349281-b0708b70-5cea-4904-998a-edac5df9a006.png)
 
 If you want to understand the implementation, there are some important concepts inside AssetPipeline : CD Scene SDK, Producer, Consumer, Processor.
 
