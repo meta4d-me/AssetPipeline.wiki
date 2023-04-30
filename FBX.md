@@ -16,3 +16,4 @@ md.lib" under `%root%\Autodesk\FBX\FBX SDK\%version%\lib\vs2019\x64\debug`. And 
 ![image](https://user-images.githubusercontent.com/75730859/235344449-7e599112-b697-4976-a45b-72e01f17156b.png)
 
 4. Click make bat again, the makefile will read current sdk configs to generate FbxProducer/FbxConsumer/... projects.
+![1682845178935](https://user-images.githubusercontent.com/75730859/235344760-43bb1c01-4d2f-49f7-b1dd-5b1522b3ca25.png)
