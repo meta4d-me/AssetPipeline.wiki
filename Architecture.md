@@ -14,11 +14,11 @@ The best way to solve it is to contribute to assimp and I am active to report is
 
 # Design pattern
 
-At first, we designed a series of APIs to describe objects in the SceneGraph. The design references assimp, OpenGEX and some other related products. Then we designed a pipeline framework to include different modules to generate/import/export data.
+At first, we designed a series of APIs to describe objects in the SceneGraph. The design references assimp, OpenGEX and some other related products.
 
 ![image](https://user-images.githubusercontent.com/75730859/235349281-b0708b70-5cea-4904-998a-edac5df9a006.png)
 
-If you want to understand the implementation, there are some important concepts inside AssetPipeline : CD Scene SDK, Producer, Consumer, Processor.
+Then we designed a pipeline framework to include different modules to generate/import/export data. There are four important concepts inside AssetPipeline : CD Scene SDK, Producer, Consumer, Processor.
 
 CD Scene SDK is a set of APIs to describe scene objects. It is a dll named AssetPipelineCore. The name of CD comes from CatDogEngine.
 
@@ -29,3 +29,5 @@ Consumer is a module which takes responsible for converting CD Scene objects to 
 And every Producer/Consumer is a dll or just a class if you don't want to expose.
 
 Processor is a framework module to connect one Producer to one Consumer. So it can do some common optimization jobs for different Producers and Consumers. For example, you want to operate every produced mesh. You don't need to write your algorithm inside every Producer. You just need to write it in the Processor.
+
+![image](https://user-images.githubusercontent.com/75730859/235349730-dcd79cb2-d997-46fd-a770-49e094e9c249.png)
