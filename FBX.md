@@ -13,6 +13,6 @@ md.lib" under `%root%\Autodesk\FBX\FBX SDK\%version%\lib\vs2019\x64\debug`. And 
 3. For AssetPipeline, there are multiple kinds of commerial sdks to integrate. The way is to create a `commercial_sdk_locations.bat` under %Root%/auto folder. For fbx, you need to set environment variable FBX_SDK_DIR inside this bat file. For example, `SET FBX_SDK_DIR=D:\fbx`.
 ![image](https://user-images.githubusercontent.com/75730859/235344395-aedbd4ee-6a47-4f49-bd45-3655e288a5a8.png)
 ![image](https://user-images.githubusercontent.com/75730859/235344449-7e599112-b697-4976-a45b-72e01f17156b.png)
-![1682845062888](https://user-images.githubusercontent.com/75730859/235344659-7426fdc6-baec-4c6d-b8a1-95c0acfcb7e3.png)
+![1682845111186](https://user-images.githubusercontent.com/75730859/235344692-191e8e95-1b7a-4b52-8c70-497a0ee0f395.png)
 
 4. Click make bat again, the makefile will read current sdk configs to generate FbxProducer/FbxConsumer/... projects.
