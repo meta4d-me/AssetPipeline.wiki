@@ -6,53 +6,11 @@ For example, set `ConvertGenericToCatDog` project as Startup project. Then modif
 
 ![image](https://user-images.githubusercontent.com/75730859/235350030-b8346d4a-4b6d-4bf0-9f78-ec197b30ee3d.png)
 
-Processor module has a detail log output for you to view scene data struct.
+Processor module has a log output for you to view scene information.
+![image](https://user-images.githubusercontent.com/75730859/235350148-f7a681c6-cf0d-47da-bf70-d1f5a8120f1d.png)
 
-`ImportSceneFile : D:\Cube.gltf`
+Also, you can see node hierarchy and mesh, material, texture info.
+![image](https://user-images.githubusercontent.com/75730859/235350184-4b40a9d1-5136-4889-9b16-d1ed51d296fb.png)
 
-`SceneDatabase :`
-        `Name : D:\Cube.gltf`
-        `AABB :`
-                `Min : (x = -1.000000, y = -1.000000, z = -1.000001)`
-                `Max : (x = 1.000000, y = 1.000000, z = 1.000000)`
-        `AxisSystem :`
-                `Handedness : LeftHandSystem`
-                `UpAxis : (x = 0.000000, y = 1.000000, z = 0.000000)`
-                `FrontAxis : (x = 1.000000, y = 0.000000, z = 0.000000)`
-        `UnitSystem :`
-                `Unit : CenterMeter`
-        `Node count : 1`
-        `Mesh count : 1`
-        `Material count : 1`
-        `Texture count : 2`
-        `Camera count : 0`
-        `Light count : 0`
-        `Bone count : 0`
-        `Animation count : 0`
-        `Track count : 0`
-
-`[Node 0] ParentID = 4294967295, Name = Cube`
-        `Translation : (x = 0.000000, y = 0.000000, z = -0.000000)`
-        `Rotation : (w = 1.000000, x = 0.000000, y = 0.000000, z = 0.000000)`
-        `Scale : (x = 1.000000, y = 1.000000, z = 1.000000)`
-        `[Associated Mesh 0]`
-
-`[Mesh 0] Name = Cube`
-        `VertexCount = 36, TriangleCount = 12`
-        `[Associated Material 0]`
-
-`[MaterialID 0] Name = Cube`
-        `[Associated Texture 0] Type = BaseColor`
-                `Path = D:/Cube_BaseColor.png`
-        `[Associated Texture 1] Type = Roughness`
-                `Path = D:/Cube_MetallicRoughness.png`
-        `[Associated Texture 1] Type = Metallic`
-                `Path = D:/Cube_MetallicRoughness.png`
-        `[Associated Mesh 0] Cube`
-
-`[Texture 0] Type = BaseColor`
-        `Path = D:/Cube_BaseColor.png`
-`[Texture 1] Type = Metallic`
-        `Path = D:/Cube_MetallicRoughness.png`
-
-`AssetPipeline costs 0.294779 seconds`
+We also care about performance issue so that we store all scene objects in plain array. We don't want to write a big class to storage every related data inside it to make a big object. That is not CPU cache friendly if you just want to loop all transform nodes or all mesh nodes. In our way, the memory address is consistent when you loop every kind of scene objects. And different scene objects are associated with object ID which is same to plain array index which can be O(1) to get the object you want.
+![image](https://user-images.githubusercontent.com/75730859/235350468-c298a2bc-cf50-4c36-8046-231575ae7725.png)
