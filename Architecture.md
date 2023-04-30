@@ -4,7 +4,7 @@ For a 3D graphics software, it is very common to communicate with different DCC 
 
 ![1682846136766](https://user-images.githubusercontent.com/75730859/235345397-342a124d-280a-40b7-b948-5538badf1947.png)
 
-For example, Maya is professional at Modeling and Animation, Unreal is professional at Realtime Rendering, Enscape is professional at Offline Rendering. Currently, there are hundreds of file formats about 3D graphics softwares. And it is very hard to flow data between them. In the development of 3D digital contents, it often loses some objects and properties after a loop of export and import.
+For example, Maya is professional at Modeling and Animation, Unreal is professional at Realtime Rendering, Enscape is professional at Offline Rendering. Currently, there are hundreds of file formats about 3D graphics softwares. And it is very hard to flow data between them. In the development of 3D digital contents, it often loses some objects and properties after a loop of export and import. Recently, we have new collaborate workflows such Ominiverse but still existed many defects to improve. 
 
 ![image](https://user-images.githubusercontent.com/75730859/235345456-9ca9bd4b-622f-4791-a791-f989863d5f89.png)
 
