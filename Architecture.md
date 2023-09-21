@@ -1,6 +1,6 @@
 # The idea of AssetPipeline
 
-For a 3D graphics software, it is very common to communicate with different DCC softwares or application specified midwares. Graphics softwares also have different kinds abilities(Modeling, Animation, Rendering, Simulation, ...) so they designed different kinds of file format to contain application specified data.
+For a 3D graphics software, it is very common to communicate with different DCC softwares or application specified midwares. Graphics softwares also have different kinds of abilities(Modeling, Animation, Rendering, Simulation, ...) so they designed different kinds of file formats to contain application specified data.
 
 ![1682846136766](https://user-images.githubusercontent.com/75730859/235345397-342a124d-280a-40b7-b948-5538badf1947.png)
 
